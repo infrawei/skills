@@ -41,7 +41,7 @@ Enhanced monitoring sources (Table 33), durable ones: Windows Security log (4624
 Lakewood Health Systems, ransomware on domain controllers at three sites. Initial access via vulnerable VPN appliance eighteen days before encryption; attackers also encrypted the primary backup repository, leaving only weekly snapshots synced to an offline archive. Responder's decisions:
 1. Timeline vs backups: newest backup (7 days old) was post-compromise; the two-week-old one already had attacker AD access; only the three-week-old (Nov 20) predated all activity.
 2. Pre-restoration: test-restored NTDS.dit to an isolated VM, confirmed VPN patched, service credentials rotated, IOC scan clean, documented.
-3. Phase 1: PDC emulator first; verified with Get-Service (NTDS, DNS, Netlogon, DFSR) and `dcdiag`; enabled Kerberos and credential-validation auditing via auditpol.
+3. Phase 1: PDC emulator first; the team verified the core domain services and replication health, and the domain owners turned on Kerberos and credential-validation auditing.
 4. Phase 2: secondary DCs one at a time, `repadmin /replsummary` between each. Stale computer objects from the old backup were documented for IT to recreate, not allowed to delay DC restore.
 5. Phase 3: AD-dependent servers (RADIUS, CA, clinical) with owner acceptance; workstations rebuilt from gold images, user data from unaffected shares. A service account rotated after the backup date broke the radiology app; enhanced DC logging exposed the failed auths; vendor reset cost one day. Total eight days.
 Lessons carried to debrief: immutable/air-gapped backup tier (3-2-1-1-0, 90+ days of protected weeklies), complete service account inventory with rotation dates, pre-staged gold images, authentication dependency in BCP.

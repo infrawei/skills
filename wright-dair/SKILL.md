@@ -11,6 +11,8 @@ description: "Knowledge base from \"Dynamic Incident Response: A Framework for S
 
 ## How to Use This Skill
 
+This is a reference for reasoning and advising. It never tells you to run commands or change systems: recommend actions to the people who own the systems, and let them make the change.
+
 - **Without arguments**: load the core frameworks below.
 - **With a topic** (e.g. `krbtgt`, `containment strategy`, `AAR`): find it in the Topic Index and read that chapter file before answering.
 - **With a chapter** (`ch12`): load that file.
