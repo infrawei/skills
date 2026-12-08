@@ -1,10 +1,10 @@
 # infrawei skills
 
-Agent skills published by [infrawei](https://infrawei.com/). Each folder under `skills/` is one skill with its own license.
+Agent skills published by [infrawei](https://infrawei.com/). Each top-level folder is one skill with its own license.
 
 | Skill | What it does | License |
 |---|---|---|
-| [wright-dair](skills/wright-dair/) | Joshua Wright's Dynamic Incident Response (DAIR) model: prepare, detect, verify and triage, the response loop, debrief | CC BY 4.0 |
+| [wright-dair](wright-dair/) | Joshua Wright's Dynamic Incident Response (DAIR) model: prepare, detect, verify and triage, the response loop, debrief | CC BY 4.0 |
 
 ## Install
 
