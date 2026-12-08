@@ -7,13 +7,11 @@ description: "Knowledge base from \"Dynamic Incident Response: A Framework for S
 
 # Dynamic Incident Response: A Framework for Security Teams
 
-| | |
-|---|---|
-| **Author** | Joshua Wright (SANS Institute) |
-| **Size** | ~666 pages, 20 chapters |
-| **Source** | [dynamicir.pdf](https://dl.dynamicincidentresponse.com/dynamicir.pdf) (free) |
-| **License** | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| **Skill** | Summarized and changed by [infrawei](https://infrawei.com/), 2026-12-08 |
+- **Author:** Joshua Wright (SANS Institute)
+- **Size:** ~666 pages, 20 chapters
+- **Source:** [dynamicir.pdf](https://dl.dynamicincidentresponse.com/dynamicir.pdf), free
+- **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- **Skill:** summarized and changed by [infrawei](https://infrawei.com/), 2026-12-08
 
 > "Dynamic Incident Response: A Framework for Security Teams" by Joshua Wright, © 2026 The Escal Institute of Advanced Technologies, Inc. d/b/a SANS Institute, licensed under CC BY 4.0.
 
