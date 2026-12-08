@@ -9,7 +9,7 @@ Published by [infrawei](https://infrawei.com/skills/wright-dair/). Generated wit
 Any host that reads `~/.agents/skills` (Copilot CLI, Amp, Codex, OpenCode):
 
 ```bash
-curl -L https://infrawei.com/skills/wright-dair.tar.gz | tar -xz -C ~/.agents/skills
+curl -L https://github.com/infrawei/skills/archive/refs/heads/main.tar.gz | tar -xz -C ~/.agents/skills --strip-components=1 skills-main/wright-dair
 ```
 
 Claude Code also needs a link:
